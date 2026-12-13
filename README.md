@@ -15,7 +15,7 @@
 $\color{#FF69B4}{\text{Hey, Dinosaur}}$ <br>
 $\color{#FF69B4}{\text{Baby, you're prehistoric}}$ <br>
 $\color{#FF69B4}{\text{Hey, dinosaur}}$ <br>
-$\color{#FF69B4}{\text{That's what you are, ha!}}$ <br                    
+$\color{#FF69B4}{\text{That's what you are, ha!}}$ <br>                   
 <img width="200" height="200" alt="roxy-lalonde-homestuck" src="https://github.com/user-attachments/assets/ebe65ecd-7619-4d8b-a223-f6ff53f4378a" /> <br>
 $\color{#FF69B4}{\text{Hey, carnivore}}$ <br>
 $\color{#FF69B4}{\text{You want my meat, I know it}}$ <br>
