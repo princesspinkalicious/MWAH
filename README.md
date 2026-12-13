@@ -28,3 +28,5 @@ $\color{#FF69B4}{\text{That's what you are, ha!}}$ <br>
 <img width="250" height="239" alt="2655796_5b924" src="https://github.com/user-attachments/assets/3fd45113-9142-4a1b-aaf4-6585f4c867a6" />
 
 <br><br>
+
+$\color{#FF69B4}{\text{ᴛʜᴀɴᴋ ʏᴏᴜ ғᴏʀ ʀᴇᴀᴅɪɴɢ! ᴄʜᴇᴄᴋ ᴏᴜᴛ ᴍʏ sᴛʀᴀᴡᴘᴀɢᴇ ᴀɴᴅ ᴍᴀʏʙᴇ ʟᴇᴀᴠᴇ ᴀ ʟɪᴛᴛʟᴇ ɴᴏᴛᴇ ғᴏʀ ᴍᴇ!<3}}$ <br>
