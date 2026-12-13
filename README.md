@@ -68,4 +68,3 @@ $\color{#FF69B4}{\text{That's what you are, ha!}}$ <br>
 
 ---
 <img width="500" height="500" alt="11966533_792a2" src="https://github.com/user-attachments/assets/c7f43fd2-b225-4206-8267-56748f6751c5" />
-
