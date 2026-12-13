@@ -1,3 +1,3 @@
-                                                             ${\color{#fa2fc7}{\mathrm{test}}}$
+$\color{red}{\text{This text is red}}$
 <img width="360" height="202" alt="5c73b64637fe8d6928fc0528c67b9b49" src="https://github.com/user-attachments/assets/0d00f721-5b5c-458b-865a-74e60c1eeffe" />
 
