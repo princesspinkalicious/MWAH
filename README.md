@@ -7,7 +7,6 @@
 
 <img width="498" height="269" alt="roxy-lalonde-glitter" src="https://github.com/user-attachments/assets/4e4c62fe-a8bb-4cb9-bc88-4c6e90a63c46" />
 ⠀
-<div align="center">
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 <img width="99" height="56" alt="lesbian_roxy_lalonde_stamp_by_rosegoldscrub_ddrpaj2-fullview" src="https://github.com/user-attachments/assets/f2c3dfe4-681b-473e-809c-2e366450907a" />
 <img width="97" height="57" alt="dl2le8o-78ee215f-1aba-4215-9089-35037eb844d0" src="https://github.com/user-attachments/assets/f091934c-18f8-4474-8922-3c9720c44a6e" />
