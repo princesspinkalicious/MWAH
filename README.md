@@ -1,5 +1,3 @@
-
-
 <div align="center">
 
 $\color{#FF69B4}{\text{𝒲ᴇʟᴄᴏᴍᴇ ᴛᴏ ᴜɴɪ's ʀᴇᴀᴅ ᴍᴇ!}}$
