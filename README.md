@@ -2,7 +2,9 @@
 <div align="center">
 
 <img width="20" height="20" alt="IMG-8802" src="https://github.com/user-attachments/assets/29171b2f-c5a8-4464-a4d9-a3d4d7a1a7b8" /> $\color{#FF69B4}{\text{𝒲ᴇʟᴄᴏᴍᴇ ᴛᴏ ᴜɴɪ's ʀᴇᴀᴅ ᴍᴇ!}}$ <img width="20" height="20" alt="IMG-8803" src="https://github.com/user-attachments/assets/16052a58-b7fa-4b26-b1f3-192d8bfc954f" />
-⠀⠀⠀⠀⠀
+
+<div align="center">
+
 <img width="498" height="269" alt="roxy-lalonde-glitter" src="https://github.com/user-attachments/assets/4e4c62fe-a8bb-4cb9-bc88-4c6e90a63c46" />
 ⠀
 <div align="center">
