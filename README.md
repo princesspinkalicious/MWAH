@@ -6,6 +6,8 @@
   
 ### <img width="20" height="20" alt="IMG-8802" src="https://github.com/user-attachments/assets/29171b2f-c5a8-4464-a4d9-a3d4d7a1a7b8" /> $\color{#FF69B4}{\text{𝒲ᴇʟᴄᴏᴍᴇ ᴛᴏ ᴜɴɪ's ʀᴇᴀᴅ ᴍᴇ!}}$ <img width="20" height="20" alt="IMG-8803" src="https://github.com/user-attachments/assets/16052a58-b7fa-4b26-b1f3-192d8bfc954f" />
 
+### $\color{#FF69B4}{\text{ᴅɴɪ: ᴘʀᴏsʜɪᴘᴘᴇʀs/ᴅᴀʀᴋsʜɪᴘᴘᴇʀs, ɴᴇᴏ-ɴᴀᴢɪs, ʀᴀᴄɪsᴛs, ʜᴏᴍᴏ/ᴛʀᴀɴsᴘᴏʙᴇs. ʙᴀsɪᴄᴀʟʟʏ ʙᴀsɪᴄ ᴅɴɪ!! ɪ ᴡɪʟʟ ʙʟᴏᴄᴋ/ʜɪᴅᴇ ʏᴏᴜ!}}$
+
 <div align="center">
 <img width="62" height="18" alt="1" src="https://github.com/user-attachments/assets/82e914c0-ea9f-4b23-baf4-7905aa637631" />
 <img width="47" height="18" alt="58" src="https://github.com/user-attachments/assets/6fc9cd61-3e89-4cf8-8322-e47dc99d8b04" />
